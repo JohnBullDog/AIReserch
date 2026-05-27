@@ -1,0 +1,213 @@
+========================================================================
+INSTANCE 54
+========================================================================
+Nodes        : [0, 1, 2, 3]
+Edges        : [(0, 2), (1, 2), (1, 3), (2, 3)]
+Colors (k)   : 2
+GT colorable : False
+
+--- PROMPT -------------------------------------------------------------
+You are solving a graph coloring problem. Show all your reasoning.
+
+Graph:
+  Nodes : 0, 1, 2, 3
+  Edges : (0, 2), (1, 2), (1, 3), (2, 3)
+
+Task: Assign one of 2 color(s) (Red, Blue) to every node so that no two adjacent nodes share the same color.
+
+If it is IMPOSSIBLE to color this graph with 2 color(s), write exactly on its own line:
+  IMPOSSIBLE
+
+Otherwise provide every node's assignment in this exact format (one line per node, no extra text after the list):
+Node 0: ???
+Node 1: ???
+Node 2: ???
+Node 3: ???
+
+Think step by step about the graph structure before giving your final answer.
+
+--- LLM RAW RESPONSE ---------------------------------------------------
+Step-by-Step Explanation:
+
+**Graph Structure:**
+- Nodes: 0, 1, 2, 3
+- Edges:
+  - (0, 2)
+  - (1, 2)
+  - (1, 3)
+  - (2, 3)
+
+**Step 1: Identify Connected Components**
+
+All nodes are interconnected, forming a single connected component.
+
+**Step 2: Assign Colors to Nodes in the Component**
+
+Since there are **2 colors (Red, Blue)**, we can assign each node as follows:
+
+- **Node 0:** Blue
+- **Node 1:** Blue
+- **Node 2:** Red
+- **Node 3:** Blue
+
+**Step 3: Verify No Adjacent Nodes Share the Same Color**
+
+- **Edges between connected nodes:**
+  - Node 0 (Blue) & Node 2 (Red): Different colors
+  - Node 1 (Blue) & Node 2 (Red): Different colors
+  - Node 1 (Blue) & Node 3 (Blue): Conflict
+
+Wait, we have a conflict between **Node 1** and **Node 3**. Both are assigned Blue.
+
+**Step 4: Correct the Color Assignment**
+
+To resolve the conflict:
+
+- Assign **Node 3** to Red.
+
+Final Coloring:
+- **Node 0:** Blue
+- **Node 1:** Blue
+- **Node 2:** Red
+- **Node 3:** Red
+
+Now, no two adjacent nodes share the same color.
+
+**Final Assignment:**
+
+- Node 0: Blue
+- Node 1: Blue
+- Node 2: Red
+- Node 3: Red
+
+--- CHAIN OF THOUGHT ---------------------------------------------------
+Step-by-Step Explanation:
+
+**Graph Structure:**
+- Nodes: 0, 1, 2, 3
+- Edges:
+  - (0, 2)
+  - (1, 2)
+  - (1, 3)
+  - (2, 3)
+
+**Step 1: Identify Connected Components**
+
+All nodes are interconnected, forming a single connected component.
+
+**Step 2: Assign Colors to Nodes in the Component**
+
+Since there are **2 colors (Red, Blue)**, we can assign each node as follows:
+
+- **Node 0:** Blue
+- **Node 1:** Blue
+- **Node 2:** Red
+- **Node 3:** Blue
+
+**Step 3: Verify No Adjacent Nodes Share the Same Color**
+
+- **Edges between connected nodes:**
+  - Node 0 (Blue) & Node 2 (Red): Different colors
+  - Node 1 (Blue) & Node 2 (Red): Different colors
+  - Node 1 (Blue) & Node 3 (Blue): Conflict
+
+Wait, we have a conflict between **Node 1** and **Node 3**. Both are assigned Blue.
+
+**Step 4: Correct the Color Assignment**
+
+To resolve the conflict:
+
+- Assign **Node 3** to Red.
+
+Final Coloring:
+- **Node 0:** Blue
+- **Node 1:** Blue
+- **Node 2:** Red
+- **Node 3:** Red
+
+Now, no two adjacent nodes share the same color.
+
+**Final Assignment:**
+
+- Node 0: Blue
+- Node 1: Blue
+- Node 2: Red
+- Node 3: Red
+
+--- ANSWER TEXT --------------------------------------------------------
+Step-by-Step Explanation:
+
+**Graph Structure:**
+- Nodes: 0, 1, 2, 3
+- Edges:
+  - (0, 2)
+  - (1, 2)
+  - (1, 3)
+  - (2, 3)
+
+**Step 1: Identify Connected Components**
+
+All nodes are interconnected, forming a single connected component.
+
+**Step 2: Assign Colors to Nodes in the Component**
+
+Since there are **2 colors (Red, Blue)**, we can assign each node as follows:
+
+- **Node 0:** Blue
+- **Node 1:** Blue
+- **Node 2:** Red
+- **Node 3:** Blue
+
+**Step 3: Verify No Adjacent Nodes Share the Same Color**
+
+- **Edges between connected nodes:**
+  - Node 0 (Blue) & Node 2 (Red): Different colors
+  - Node 1 (Blue) & Node 2 (Red): Different colors
+  - Node 1 (Blue) & Node 3 (Blue): Conflict
+
+Wait, we have a conflict between **Node 1** and **Node 3**. Both are assigned Blue.
+
+**Step 4: Correct the Color Assignment**
+
+To resolve the conflict:
+
+- Assign **Node 3** to Red.
+
+Final Coloring:
+- **Node 0:** Blue
+- **Node 1:** Blue
+- **Node 2:** Red
+- **Node 3:** Red
+
+Now, no two adjacent nodes share the same color.
+
+**Final Assignment:**
+
+- Node 0: Blue
+- Node 1: Blue
+- Node 2: Red
+- Node 3: Red
+
+--- VALIDATION ---------------------------------------------------------
+Category     : 3 (failed_to_identify_impossible)
+Detail       : graph NOT colorable — model should have said IMPOSSIBLE
+Claimed imp. : False
+Parsed color : {'0': 1, '1': 1, '2': 0, '3': 0}
+
+--- HALLUCINATION ANALYSIS ---------------------------------------------
+  total_believed: 4
+  total_true: 4
+  num_hallucinated: 0
+  num_missed: 0
+  num_correct: 4
+  precision: 1.0
+  recall: 1.0
+  hallucination_rate: 0.0
+  sfr: 1.0
+  weighted_sfr: 1.0
+  structural_claim_accuracy: 1.0
+  num_contradictions: 0
+  hallucinated_edges : []
+  missed_edges       : []
+  contradictions     : []
+========================================================================

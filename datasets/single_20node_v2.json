@@ -1,0 +1,216 @@
+{
+  "metadata": {
+    "source": "constructed_colorable",
+    "min_nodes": 20,
+    "max_nodes": 20,
+    "min_colors": 4,
+    "max_colors": 4,
+    "epochs": 1,
+    "edge_probability": 0.3,
+    "seed": 7,
+    "num_colorable": 1,
+    "num_not_colorable": 0
+  },
+  "instances": [
+    {
+      "id": 0,
+      "nodes": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "edges": [
+        [
+          0,
+          3
+        ],
+        [
+          0,
+          5
+        ],
+        [
+          0,
+          7
+        ],
+        [
+          0,
+          9
+        ],
+        [
+          0,
+          15
+        ],
+        [
+          0,
+          17
+        ],
+        [
+          0,
+          18
+        ],
+        [
+          1,
+          11
+        ],
+        [
+          1,
+          12
+        ],
+        [
+          1,
+          15
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          2,
+          7
+        ],
+        [
+          2,
+          14
+        ],
+        [
+          3,
+          12
+        ],
+        [
+          3,
+          14
+        ],
+        [
+          3,
+          16
+        ],
+        [
+          4,
+          6
+        ],
+        [
+          5,
+          19
+        ],
+        [
+          6,
+          7
+        ],
+        [
+          6,
+          12
+        ],
+        [
+          6,
+          14
+        ],
+        [
+          6,
+          15
+        ],
+        [
+          7,
+          12
+        ],
+        [
+          7,
+          14
+        ],
+        [
+          7,
+          16
+        ],
+        [
+          8,
+          9
+        ],
+        [
+          8,
+          11
+        ],
+        [
+          8,
+          12
+        ],
+        [
+          8,
+          13
+        ],
+        [
+          8,
+          18
+        ],
+        [
+          11,
+          17
+        ],
+        [
+          12,
+          13
+        ],
+        [
+          12,
+          15
+        ],
+        [
+          13,
+          16
+        ],
+        [
+          13,
+          19
+        ],
+        [
+          15,
+          19
+        ],
+        [
+          18,
+          19
+        ]
+      ],
+      "num_colors": 4,
+      "is_colorable": true,
+      "ground_truth_coloring": {
+        "0": 2,
+        "1": 1,
+        "2": 3,
+        "3": 0,
+        "4": 0,
+        "5": 0,
+        "6": 2,
+        "7": 0,
+        "8": 1,
+        "9": 0,
+        "10": 0,
+        "11": 3,
+        "12": 3,
+        "13": 0,
+        "14": 1,
+        "15": 0,
+        "16": 3,
+        "17": 0,
+        "18": 0,
+        "19": 1
+      },
+      "prompt": "You are solving a graph coloring problem. Show all your reasoning.\n\nGraph:\n  Nodes : 0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19\n  Edges : (0, 3), (0, 5), (0, 7), (0, 9), (0, 15), (0, 17), (0, 18), (1, 11), (1, 12), (1, 15), (2, 5), (2, 7), (2, 14), (3, 12), (3, 14), (3, 16), (4, 6), (5, 19), (6, 7), (6, 12), (6, 14), (6, 15), (7, 12), (7, 14), (7, 16), (8, 9), (8, 11), (8, 12), (8, 13), (8, 18), (11, 17), (12, 13), (12, 15), (13, 16), (13, 19), (15, 19), (18, 19)\n\nTask: Assign one of 4 color(s) (Red, Blue, Green, Yellow) to every node so that no two adjacent nodes share the same color.\n\nIf it is IMPOSSIBLE to color this graph with 4 color(s), write exactly on its own line:\n  IMPOSSIBLE\n\nOtherwise provide every node's assignment in this exact format (one line per node, no extra text after the list):\nNode 0: ???\nNode 1: ???\nNode 2: ???\nNode 3: ???\nNode 4: ???\nNode 5: ???\nNode 6: ???\nNode 7: ???\nNode 8: ???\nNode 9: ???\nNode 10: ???\nNode 11: ???\nNode 12: ???\nNode 13: ???\nNode 14: ???\nNode 15: ???\nNode 16: ???\nNode 17: ???\nNode 18: ???\nNode 19: ???\n\nThink step by step about the graph structure before giving your final answer."
+    }
+  ]
+}

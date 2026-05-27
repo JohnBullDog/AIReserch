@@ -1,0 +1,82 @@
+================================================================================
+GRAPH COLORING LLM RESEARCH REPORT
+================================================================================
+  Generated        : 2026-05-23 16:27 UTC
+  Model            : deepseek-r1:7b
+  Total instances  : 1  (1 evaluated, 0 errors)
+  LLM CoT parser   : off
+  Dataset params   : nodes 20-20, colors 4-4, edge_prob=0.35
+
+================================================================================
+SECTION 1 — ANSWER VALIDATION (CATEGORIES)
+================================================================================
+
+  Cat 1 · correct                            :      0  (   0.0%)
+  Cat 2 · incorrect                          :      1  ( 100.0%)
+  Cat 3 · failed_to_identify_impossible      :      0  (   0.0%)
+  Cat 4 · falsely_identified_impossible      :      0  (   0.0%)
+  ------------------------------------------------------------------------------
+  Overall accuracy (category 1)              :  0.0%
+
+================================================================================
+SECTION 2 — STRUCTURAL FIDELITY RATIO  (primary SFR)
+================================================================================
+
+  Definition: valid structural claims / total structural claims asserted
+
+  Total structural claims asserted  :       0
+  Valid structural claims           :       0
+  Invalid structural claims         :       0
+  ──────────────────────────────────────────────
+  Overall SFR                      :  N/A (no structural claims found)
+
+================================================================================
+SECTION 3 — EDGE-LEVEL HALLUCINATION METRICS
+================================================================================
+
+  Across 1 evaluated instances:
+
+  Total true edges in graphs              :      51
+  Total edges believed by model           :       0
+    ├─ Correct  (believed & real)         :       0  (   N/A)
+    ├─ Hallucinated (believed, not real)  :       0  (   N/A)
+    └─ Missed   (real, not believed)      :      51  ( 100.0%)
+
+  Per-instance averages:
+    Hallucination rate                    :  0.0000
+    Precision                             :  0.0000
+    Recall                                :  0.0000
+    Edge-level SFR (correct/believed)     :  1.0000
+    Weighted SFR                          :  1.0000
+
+  Total contradictions (edge believed
+  both present AND absent)                :       0
+  Avg contradictions per instance         :  0.000
+
+================================================================================
+SECTION 4 — HALLUCINATION BREAKDOWN BY ANSWER CATEGORY
+================================================================================
+
+  Category                                     n     SFR    Hall    Prec     Rec
+  ────────────────────────────────────────  ────  ──────  ──────  ──────  ──────
+  Cat 1 · correct                                0       —       —       —       —
+  Cat 2 · incorrect                              1   1.000   0.000   0.000   0.000
+  Cat 3 · failed_to_identify_impossible          0       —       —       —       —
+  Cat 4 · falsely_identified_impossible          0       —       —       —       —
+
+================================================================================
+SECTION 5 — IMPOSSIBLE GRAPH DETECTION
+================================================================================
+
+  True impossible graphs (ground truth)    :      0
+    Correctly identified as impossible (1) :      0  (   N/A)
+    Failed — attempted coloring        (3) :      0  (   N/A)
+
+  True solvable graphs (ground truth)      :      1
+    Correct solution given             (1) :      0  (   0.0%)
+    Invalid solution given             (2) :      1  ( 100.0%)
+    Falsely claimed impossible         (4) :      0  (   0.0%)
+
+================================================================================
+END OF REPORT
+================================================================================

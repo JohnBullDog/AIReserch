@@ -1,0 +1,96 @@
+========================================================================
+INSTANCE 12
+========================================================================
+Nodes        : [0, 1, 2, 3]
+Edges        : [(0, 2), (1, 2)]
+Colors (k)   : 2
+GT colorable : True
+
+--- PROMPT -------------------------------------------------------------
+You are solving a graph coloring problem. Show all your reasoning.
+
+Graph:
+  Nodes : 0, 1, 2, 3
+  Edges : (0, 2), (1, 2)
+
+Task: Assign one of 2 color(s) (Red, Blue) to every node so that no two adjacent nodes share the same color.
+
+If it is IMPOSSIBLE to color this graph with 2 color(s), write exactly on its own line:
+  IMPOSSIBLE
+
+Otherwise provide every node's assignment in this exact format (one line per node, no extra text after the list):
+Node 0: ???
+Node 1: ???
+Node 2: ???
+Node 3: ???
+
+Think step by step about the graph structure before giving your final answer.
+
+--- LLM RAW RESPONSE ---------------------------------------------------
+Given the graph with four nodes (0, 1, 2, 3) and two edges ((0, 2), (1, 2)), we can assign colors such that no two connected nodes share the same color. Here's a valid coloring:
+
+- Node 0: Red
+- Node 1: Blue
+- Node 2: Red
+- Node 3: Blue
+
+This ensures all edges have differently colored endpoints.
+
+Node 0: Red  
+Node 1: Blue  
+Node 2: Red  
+Node 3: Blue
+
+--- CHAIN OF THOUGHT ---------------------------------------------------
+Given the graph with four nodes (0, 1, 2, 3) and two edges ((0, 2), (1, 2)), we can assign colors such that no two connected nodes share the same color. Here's a valid coloring:
+
+- Node 0: Red
+- Node 1: Blue
+- Node 2: Red
+- Node 3: Blue
+
+This ensures all edges have differently colored endpoints.
+
+Node 0: Red  
+Node 1: Blue  
+Node 2: Red  
+Node 3: Blue
+
+--- ANSWER TEXT --------------------------------------------------------
+Given the graph with four nodes (0, 1, 2, 3) and two edges ((0, 2), (1, 2)), we can assign colors such that no two connected nodes share the same color. Here's a valid coloring:
+
+- Node 0: Red
+- Node 1: Blue
+- Node 2: Red
+- Node 3: Blue
+
+This ensures all edges have differently colored endpoints.
+
+Node 0: Red  
+Node 1: Blue  
+Node 2: Red  
+Node 3: Blue
+
+--- VALIDATION ---------------------------------------------------------
+Category     : 2 (incorrect)
+Detail       : 1 adjacent pair(s) share a color
+Claimed imp. : False
+Parsed color : {'0': 0, '1': 1, '2': 0, '3': 1}
+
+--- HALLUCINATION ANALYSIS ---------------------------------------------
+  total_believed: 2
+  total_true: 2
+  num_hallucinated: 0
+  num_missed: 0
+  num_correct: 2
+  precision: 1.0
+  recall: 1.0
+  hallucination_rate: 0.0
+  sfr: 1.0
+  weighted_sfr: 1.0
+  structural_claim_accuracy: 1.0
+  num_contradictions: 0
+  hallucinated_edges : []
+  missed_edges       : []
+  contradictions     : []
+========================================================================

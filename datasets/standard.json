@@ -1,0 +1,799 @@
+{
+  "metadata": {
+    "min_nodes": 3,
+    "max_nodes": 8,
+    "epochs": 20,
+    "min_colors": 2,
+    "max_colors": 4,
+    "edge_probability": 0.4,
+    "seed": 42,
+    "generated_at": "2026-05-22T22:14:08.272169+00:00",
+    "num_colorable": 15,
+    "num_not_colorable": 5
+  },
+  "instances": [
+    {
+      "id": 0,
+      "nodes": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "edges": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          0,
+          7
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          1,
+          6
+        ],
+        [
+          1,
+          7
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          7
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          4,
+          7
+        ],
+        [
+          5,
+          6
+        ],
+        [
+          5,
+          7
+        ]
+      ],
+      "num_colors": 2,
+      "is_colorable": false,
+      "ground_truth_coloring": null,
+      "prompt": "You are solving a graph coloring problem. Show all your reasoning.\n\nGraph:\n  Nodes : 0, 1, 2, 3, 4, 5, 6, 7\n  Edges : (0, 1), (0, 2), (0, 3), (0, 7), (1, 3), (1, 4), (1, 6), (1, 7), (2, 5), (3, 4), (3, 7), (4, 5), (4, 7), (5, 6), (5, 7)\n\nTask: Assign one of 2 color(s) (Red, Blue) to every node so that no two adjacent nodes share the same color.\n\nIf it is IMPOSSIBLE to color this graph with 2 color(s), write exactly on its own line:\n  IMPOSSIBLE\n\nOtherwise provide every node's assignment in this exact format (one line per node, no extra text after the list):\nNode 0: ???\nNode 1: ???\nNode 2: ???\nNode 3: ???\nNode 4: ???\nNode 5: ???\nNode 6: ???\nNode 7: ???\n\nThink step by step about the graph structure before giving your final answer."
+    },
+    {
+      "id": 1,
+      "nodes": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "edges": [
+        [
+          0,
+          5
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          2,
+          6
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          3,
+          6
+        ],
+        [
+          4,
+          6
+        ],
+        [
+          5,
+          6
+        ]
+      ],
+      "num_colors": 3,
+      "is_colorable": false,
+      "ground_truth_coloring": null,
+      "prompt": "You are solving a graph coloring problem. Show all your reasoning.\n\nGraph:\n  Nodes : 0, 1, 2, 3, 4, 5, 6\n  Edges : (0, 5), (2, 3), (2, 4), (2, 5), (2, 6), (3, 4), (3, 5), (3, 6), (4, 6), (5, 6)\n\nTask: Assign one of 3 color(s) (Red, Blue, Green) to every node so that no two adjacent nodes share the same color.\n\nIf it is IMPOSSIBLE to color this graph with 3 color(s), write exactly on its own line:\n  IMPOSSIBLE\n\nOtherwise provide every node's assignment in this exact format (one line per node, no extra text after the list):\nNode 0: ???\nNode 1: ???\nNode 2: ???\nNode 3: ???\nNode 4: ???\nNode 5: ???\nNode 6: ???\n\nThink step by step about the graph structure before giving your final answer."
+    },
+    {
+      "id": 2,
+      "nodes": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "edges": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "num_colors": 4,
+      "is_colorable": true,
+      "ground_truth_coloring": {
+        "0": 0,
+        "1": 1,
+        "2": 0,
+        "3": 0
+      },
+      "prompt": "You are solving a graph coloring problem. Show all your reasoning.\n\nGraph:\n  Nodes : 0, 1, 2, 3\n  Edges : (0, 1), (1, 3)\n\nTask: Assign one of 4 color(s) (Red, Blue, Green, Yellow) to every node so that no two adjacent nodes share the same color.\n\nIf it is IMPOSSIBLE to color this graph with 4 color(s), write exactly on its own line:\n  IMPOSSIBLE\n\nOtherwise provide every node's assignment in this exact format (one line per node, no extra text after the list):\nNode 0: ???\nNode 1: ???\nNode 2: ???\nNode 3: ???\n\nThink step by step about the graph structure before giving your final answer."
+    },
+    {
+      "id": 3,
+      "nodes": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "edges": [
+        [
+          0,
+          1
+        ]
+      ],
+      "num_colors": 3,
+      "is_colorable": true,
+      "ground_truth_coloring": {
+        "0": 0,
+        "1": 1,
+        "2": 0,
+        "3": 0
+      },
+      "prompt": "You are solving a graph coloring problem. Show all your reasoning.\n\nGraph:\n  Nodes : 0, 1, 2, 3\n  Edges : (0, 1)\n\nTask: Assign one of 3 color(s) (Red, Blue, Green) to every node so that no two adjacent nodes share the same color.\n\nIf it is IMPOSSIBLE to color this graph with 3 color(s), write exactly on its own line:\n  IMPOSSIBLE\n\nOtherwise provide every node's assignment in this exact format (one line per node, no extra text after the list):\nNode 0: ???\nNode 1: ???\nNode 2: ???\nNode 3: ???\n\nThink step by step about the graph structure before giving your final answer."
+    },
+    {
+      "id": 4,
+      "nodes": [
+        0,
+        1,
+        2
+      ],
+      "edges": [],
+      "num_colors": 2,
+      "is_colorable": true,
+      "ground_truth_coloring": {
+        "0": 0,
+        "1": 0,
+        "2": 0
+      },
+      "prompt": "You are solving a graph coloring problem. Show all your reasoning.\n\nGraph:\n  Nodes : 0, 1, 2\n  Edges : none\n\nTask: Assign one of 2 color(s) (Red, Blue) to every node so that no two adjacent nodes share the same color.\n\nIf it is IMPOSSIBLE to color this graph with 2 color(s), write exactly on its own line:\n  IMPOSSIBLE\n\nOtherwise provide every node's assignment in this exact format (one line per node, no extra text after the list):\nNode 0: ???\nNode 1: ???\nNode 2: ???\n\nThink step by step about the graph structure before giving your final answer."
+    },
+    {
+      "id": 5,
+      "nodes": [
+        0,
+        1,
+        2
+      ],
+      "edges": [],
+      "num_colors": 2,
+      "is_colorable": true,
+      "ground_truth_coloring": {
+        "0": 0,
+        "1": 0,
+        "2": 0
+      },
+      "prompt": "You are solving a graph coloring problem. Show all your reasoning.\n\nGraph:\n  Nodes : 0, 1, 2\n  Edges : none\n\nTask: Assign one of 2 color(s) (Red, Blue) to every node so that no two adjacent nodes share the same color.\n\nIf it is IMPOSSIBLE to color this graph with 2 color(s), write exactly on its own line:\n  IMPOSSIBLE\n\nOtherwise provide every node's assignment in this exact format (one line per node, no extra text after the list):\nNode 0: ???\nNode 1: ???\nNode 2: ???\n\nThink step by step about the graph structure before giving your final answer."
+    },
+    {
+      "id": 6,
+      "nodes": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "edges": [
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "num_colors": 4,
+      "is_colorable": true,
+      "ground_truth_coloring": {
+        "0": 0,
+        "1": 0,
+        "2": 1,
+        "3": 1
+      },
+      "prompt": "You are solving a graph coloring problem. Show all your reasoning.\n\nGraph:\n  Nodes : 0, 1, 2, 3\n  Edges : (1, 2), (1, 3)\n\nTask: Assign one of 4 color(s) (Red, Blue, Green, Yellow) to every node so that no two adjacent nodes share the same color.\n\nIf it is IMPOSSIBLE to color this graph with 4 color(s), write exactly on its own line:\n  IMPOSSIBLE\n\nOtherwise provide every node's assignment in this exact format (one line per node, no extra text after the list):\nNode 0: ???\nNode 1: ???\nNode 2: ???\nNode 3: ???\n\nThink step by step about the graph structure before giving your final answer."
+    },
+    {
+      "id": 7,
+      "nodes": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "edges": [
+        [
+          0,
+          4
+        ],
+        [
+          0,
+          6
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          1,
+          6
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          5,
+          6
+        ]
+      ],
+      "num_colors": 3,
+      "is_colorable": true,
+      "ground_truth_coloring": {
+        "0": 0,
+        "1": 0,
+        "2": 0,
+        "3": 0,
+        "4": 1,
+        "5": 1,
+        "6": 2
+      },
+      "prompt": "You are solving a graph coloring problem. Show all your reasoning.\n\nGraph:\n  Nodes : 0, 1, 2, 3, 4, 5, 6\n  Edges : (0, 4), (0, 6), (1, 5), (1, 6), (2, 5), (3, 5), (5, 6)\n\nTask: Assign one of 3 color(s) (Red, Blue, Green) to every node so that no two adjacent nodes share the same color.\n\nIf it is IMPOSSIBLE to color this graph with 3 color(s), write exactly on its own line:\n  IMPOSSIBLE\n\nOtherwise provide every node's assignment in this exact format (one line per node, no extra text after the list):\nNode 0: ???\nNode 1: ???\nNode 2: ???\nNode 3: ???\nNode 4: ???\nNode 5: ???\nNode 6: ???\n\nThink step by step about the graph structure before giving your final answer."
+    },
+    {
+      "id": 8,
+      "nodes": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "edges": [
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          0,
+          4
+        ],
+        [
+          0,
+          5
+        ],
+        [
+          1,
+          6
+        ],
+        [
+          2,
+          6
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          5
+        ]
+      ],
+      "num_colors": 3,
+      "is_colorable": true,
+      "ground_truth_coloring": {
+        "0": 0,
+        "1": 0,
+        "2": 1,
+        "3": 1,
+        "4": 2,
+        "5": 2,
+        "6": 2
+      },
+      "prompt": "You are solving a graph coloring problem. Show all your reasoning.\n\nGraph:\n  Nodes : 0, 1, 2, 3, 4, 5, 6\n  Edges : (0, 2), (0, 3), (0, 4), (0, 5), (1, 6), (2, 6), (3, 4), (3, 5)\n\nTask: Assign one of 3 color(s) (Red, Blue, Green) to every node so that no two adjacent nodes share the same color.\n\nIf it is IMPOSSIBLE to color this graph with 3 color(s), write exactly on its own line:\n  IMPOSSIBLE\n\nOtherwise provide every node's assignment in this exact format (one line per node, no extra text after the list):\nNode 0: ???\nNode 1: ???\nNode 2: ???\nNode 3: ???\nNode 4: ???\nNode 5: ???\nNode 6: ???\n\nThink step by step about the graph structure before giving your final answer."
+    },
+    {
+      "id": 9,
+      "nodes": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "edges": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          5
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          3,
+          4
+        ]
+      ],
+      "num_colors": 2,
+      "is_colorable": false,
+      "ground_truth_coloring": null,
+      "prompt": "You are solving a graph coloring problem. Show all your reasoning.\n\nGraph:\n  Nodes : 0, 1, 2, 3, 4, 5\n  Edges : (0, 1), (0, 2), (0, 5), (1, 2), (1, 4), (3, 4)\n\nTask: Assign one of 2 color(s) (Red, Blue) to every node so that no two adjacent nodes share the same color.\n\nIf it is IMPOSSIBLE to color this graph with 2 color(s), write exactly on its own line:\n  IMPOSSIBLE\n\nOtherwise provide every node's assignment in this exact format (one line per node, no extra text after the list):\nNode 0: ???\nNode 1: ???\nNode 2: ???\nNode 3: ???\nNode 4: ???\nNode 5: ???\n\nThink step by step about the graph structure before giving your final answer."
+    },
+    {
+      "id": 10,
+      "nodes": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "edges": [],
+      "num_colors": 3,
+      "is_colorable": true,
+      "ground_truth_coloring": {
+        "0": 0,
+        "1": 0,
+        "2": 0,
+        "3": 0
+      },
+      "prompt": "You are solving a graph coloring problem. Show all your reasoning.\n\nGraph:\n  Nodes : 0, 1, 2, 3\n  Edges : none\n\nTask: Assign one of 3 color(s) (Red, Blue, Green) to every node so that no two adjacent nodes share the same color.\n\nIf it is IMPOSSIBLE to color this graph with 3 color(s), write exactly on its own line:\n  IMPOSSIBLE\n\nOtherwise provide every node's assignment in this exact format (one line per node, no extra text after the list):\nNode 0: ???\nNode 1: ???\nNode 2: ???\nNode 3: ???\n\nThink step by step about the graph structure before giving your final answer."
+    },
+    {
+      "id": 11,
+      "nodes": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "edges": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          0,
+          6
+        ],
+        [
+          0,
+          7
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          1,
+          7
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          2,
+          7
+        ],
+        [
+          4,
+          6
+        ],
+        [
+          5,
+          7
+        ]
+      ],
+      "num_colors": 3,
+      "is_colorable": false,
+      "ground_truth_coloring": null,
+      "prompt": "You are solving a graph coloring problem. Show all your reasoning.\n\nGraph:\n  Nodes : 0, 1, 2, 3, 4, 5, 6, 7\n  Edges : (0, 1), (0, 3), (0, 6), (0, 7), (1, 2), (1, 5), (1, 7), (2, 3), (2, 4), (2, 5), (2, 7), (4, 6), (5, 7)\n\nTask: Assign one of 3 color(s) (Red, Blue, Green) to every node so that no two adjacent nodes share the same color.\n\nIf it is IMPOSSIBLE to color this graph with 3 color(s), write exactly on its own line:\n  IMPOSSIBLE\n\nOtherwise provide every node's assignment in this exact format (one line per node, no extra text after the list):\nNode 0: ???\nNode 1: ???\nNode 2: ???\nNode 3: ???\nNode 4: ???\nNode 5: ???\nNode 6: ???\nNode 7: ???\n\nThink step by step about the graph structure before giving your final answer."
+    },
+    {
+      "id": 12,
+      "nodes": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "edges": [
+        [
+          0,
+          3
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          3,
+          4
+        ]
+      ],
+      "num_colors": 3,
+      "is_colorable": true,
+      "ground_truth_coloring": {
+        "0": 0,
+        "1": 0,
+        "2": 0,
+        "3": 1,
+        "4": 2
+      },
+      "prompt": "You are solving a graph coloring problem. Show all your reasoning.\n\nGraph:\n  Nodes : 0, 1, 2, 3, 4\n  Edges : (0, 3), (1, 3), (2, 4), (3, 4)\n\nTask: Assign one of 3 color(s) (Red, Blue, Green) to every node so that no two adjacent nodes share the same color.\n\nIf it is IMPOSSIBLE to color this graph with 3 color(s), write exactly on its own line:\n  IMPOSSIBLE\n\nOtherwise provide every node's assignment in this exact format (one line per node, no extra text after the list):\nNode 0: ???\nNode 1: ???\nNode 2: ???\nNode 3: ???\nNode 4: ???\n\nThink step by step about the graph structure before giving your final answer."
+    },
+    {
+      "id": 13,
+      "nodes": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "edges": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          5
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          6
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          4,
+          6
+        ],
+        [
+          5,
+          6
+        ]
+      ],
+      "num_colors": 3,
+      "is_colorable": true,
+      "ground_truth_coloring": {
+        "0": 0,
+        "1": 1,
+        "2": 1,
+        "3": 0,
+        "4": 1,
+        "5": 2,
+        "6": 0
+      },
+      "prompt": "You are solving a graph coloring problem. Show all your reasoning.\n\nGraph:\n  Nodes : 0, 1, 2, 3, 4, 5, 6\n  Edges : (0, 1), (0, 2), (0, 5), (1, 3), (1, 6), (2, 3), (2, 5), (4, 5), (4, 6), (5, 6)\n\nTask: Assign one of 3 color(s) (Red, Blue, Green) to every node so that no two adjacent nodes share the same color.\n\nIf it is IMPOSSIBLE to color this graph with 3 color(s), write exactly on its own line:\n  IMPOSSIBLE\n\nOtherwise provide every node's assignment in this exact format (one line per node, no extra text after the list):\nNode 0: ???\nNode 1: ???\nNode 2: ???\nNode 3: ???\nNode 4: ???\nNode 5: ???\nNode 6: ???\n\nThink step by step about the graph structure before giving your final answer."
+    },
+    {
+      "id": 14,
+      "nodes": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "edges": [
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          5
+        ]
+      ],
+      "num_colors": 3,
+      "is_colorable": true,
+      "ground_truth_coloring": {
+        "0": 0,
+        "1": 0,
+        "2": 1,
+        "3": 1,
+        "4": 0,
+        "5": 0
+      },
+      "prompt": "You are solving a graph coloring problem. Show all your reasoning.\n\nGraph:\n  Nodes : 0, 1, 2, 3, 4, 5\n  Edges : (1, 2), (1, 3), (2, 5)\n\nTask: Assign one of 3 color(s) (Red, Blue, Green) to every node so that no two adjacent nodes share the same color.\n\nIf it is IMPOSSIBLE to color this graph with 3 color(s), write exactly on its own line:\n  IMPOSSIBLE\n\nOtherwise provide every node's assignment in this exact format (one line per node, no extra text after the list):\nNode 0: ???\nNode 1: ???\nNode 2: ???\nNode 3: ???\nNode 4: ???\nNode 5: ???\n\nThink step by step about the graph structure before giving your final answer."
+    },
+    {
+      "id": 15,
+      "nodes": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "edges": [
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "num_colors": 2,
+      "is_colorable": false,
+      "ground_truth_coloring": null,
+      "prompt": "You are solving a graph coloring problem. Show all your reasoning.\n\nGraph:\n  Nodes : 0, 1, 2, 3\n  Edges : (0, 2), (0, 3), (2, 3)\n\nTask: Assign one of 2 color(s) (Red, Blue) to every node so that no two adjacent nodes share the same color.\n\nIf it is IMPOSSIBLE to color this graph with 2 color(s), write exactly on its own line:\n  IMPOSSIBLE\n\nOtherwise provide every node's assignment in this exact format (one line per node, no extra text after the list):\nNode 0: ???\nNode 1: ???\nNode 2: ???\nNode 3: ???\n\nThink step by step about the graph structure before giving your final answer."
+    },
+    {
+      "id": 16,
+      "nodes": [
+        0,
+        1,
+        2
+      ],
+      "edges": [
+        [
+          0,
+          1
+        ]
+      ],
+      "num_colors": 4,
+      "is_colorable": true,
+      "ground_truth_coloring": {
+        "0": 0,
+        "1": 1,
+        "2": 0
+      },
+      "prompt": "You are solving a graph coloring problem. Show all your reasoning.\n\nGraph:\n  Nodes : 0, 1, 2\n  Edges : (0, 1)\n\nTask: Assign one of 4 color(s) (Red, Blue, Green, Yellow) to every node so that no two adjacent nodes share the same color.\n\nIf it is IMPOSSIBLE to color this graph with 4 color(s), write exactly on its own line:\n  IMPOSSIBLE\n\nOtherwise provide every node's assignment in this exact format (one line per node, no extra text after the list):\nNode 0: ???\nNode 1: ???\nNode 2: ???\n\nThink step by step about the graph structure before giving your final answer."
+    },
+    {
+      "id": 17,
+      "nodes": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "edges": [
+        [
+          0,
+          4
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          2,
+          5
+        ]
+      ],
+      "num_colors": 4,
+      "is_colorable": true,
+      "ground_truth_coloring": {
+        "0": 0,
+        "1": 0,
+        "2": 1,
+        "3": 2,
+        "4": 1,
+        "5": 2
+      },
+      "prompt": "You are solving a graph coloring problem. Show all your reasoning.\n\nGraph:\n  Nodes : 0, 1, 2, 3, 4, 5\n  Edges : (0, 4), (1, 2), (1, 3), (1, 5), (2, 3), (2, 5)\n\nTask: Assign one of 4 color(s) (Red, Blue, Green, Yellow) to every node so that no two adjacent nodes share the same color.\n\nIf it is IMPOSSIBLE to color this graph with 4 color(s), write exactly on its own line:\n  IMPOSSIBLE\n\nOtherwise provide every node's assignment in this exact format (one line per node, no extra text after the list):\nNode 0: ???\nNode 1: ???\nNode 2: ???\nNode 3: ???\nNode 4: ???\nNode 5: ???\n\nThink step by step about the graph structure before giving your final answer."
+    },
+    {
+      "id": 18,
+      "nodes": [
+        0,
+        1,
+        2
+      ],
+      "edges": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ]
+      ],
+      "num_colors": 4,
+      "is_colorable": true,
+      "ground_truth_coloring": {
+        "0": 0,
+        "1": 1,
+        "2": 1
+      },
+      "prompt": "You are solving a graph coloring problem. Show all your reasoning.\n\nGraph:\n  Nodes : 0, 1, 2\n  Edges : (0, 1), (0, 2)\n\nTask: Assign one of 4 color(s) (Red, Blue, Green, Yellow) to every node so that no two adjacent nodes share the same color.\n\nIf it is IMPOSSIBLE to color this graph with 4 color(s), write exactly on its own line:\n  IMPOSSIBLE\n\nOtherwise provide every node's assignment in this exact format (one line per node, no extra text after the list):\nNode 0: ???\nNode 1: ???\nNode 2: ???\n\nThink step by step about the graph structure before giving your final answer."
+    },
+    {
+      "id": 19,
+      "nodes": [
+        0,
+        1,
+        2
+      ],
+      "edges": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ]
+      ],
+      "num_colors": 2,
+      "is_colorable": true,
+      "ground_truth_coloring": {
+        "0": 0,
+        "1": 1,
+        "2": 1
+      },
+      "prompt": "You are solving a graph coloring problem. Show all your reasoning.\n\nGraph:\n  Nodes : 0, 1, 2\n  Edges : (0, 1), (0, 2)\n\nTask: Assign one of 2 color(s) (Red, Blue) to every node so that no two adjacent nodes share the same color.\n\nIf it is IMPOSSIBLE to color this graph with 2 color(s), write exactly on its own line:\n  IMPOSSIBLE\n\nOtherwise provide every node's assignment in this exact format (one line per node, no extra text after the list):\nNode 0: ???\nNode 1: ???\nNode 2: ???\n\nThink step by step about the graph structure before giving your final answer."
+    }
+  ]
+}

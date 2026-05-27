@@ -1,0 +1,139 @@
+========================================================================
+INSTANCE 76
+========================================================================
+Nodes        : [0, 1, 2, 3, 4, 5, 6, 7]
+Edges        : [(2, 3)]
+Colors (k)   : 4
+GT colorable : True
+
+--- PROMPT -------------------------------------------------------------
+You are solving a graph coloring problem. Show all your reasoning.
+
+Graph:
+  Nodes : 0, 1, 2, 3, 4, 5, 6, 7
+  Edges : (2, 3)
+
+Task: Assign one of 4 color(s) (Red, Blue, Green, Yellow) to every node so that no two adjacent nodes share the same color.
+
+If it is IMPOSSIBLE to color this graph with 4 color(s), write exactly on its own line:
+  IMPOSSIBLE
+
+Otherwise provide every node's assignment in this exact format (one line per node, no extra text after the list):
+Node 0: ???
+Node 1: ???
+Node 2: ???
+Node 3: ???
+Node 4: ???
+Node 5: ???
+Node 6: ???
+Node 7: ???
+
+Think step by step about the graph structure before giving your final answer.
+
+--- LLM RAW RESPONSE ---------------------------------------------------
+To solve the problem, we need to color the given graph with the constraint that no two adjacent vertices share the same color using only four colors: Red (R), Green (G), Blue (B), and Yellow (Y).
+
+1. **Identify Adjacent Nodes**: First, identify which nodes are connected by edges.
+   - Edge 0-1
+   - No other edges.
+
+2. **Color Assignment**:
+   - Assign unique colors to the first two non-connected nodes (nodes 0 and 1) to avoid conflict with their adjacent node (node 1 is only connected to node 0).
+     - Node 0: Red (R)
+     - Node 1: Green (G)
+
+3. **Color Remaining Nodes**:
+   - Nodes 2, 3, 4, 5, 6, and 7 are non-connected except for the edge between 0 and 1.
+   - Assign any color from R, G, B, Y to these nodes without worrying about adjacent constraints since they aren't connected by an edge.
+
+**Final Coloring**:
+- Node 0: Red (R)
+- Node 1: Green (G)
+- Node 2: Yellow (Y)
+- Node 3: Blue (B)
+- Node 4: Red (R)
+- Node 5: Blue (B)
+- Node 6: Yellow (Y)
+- Node 7: Green (G)
+
+This coloring ensures that no two adjacent nodes share the same color.
+
+--- CHAIN OF THOUGHT ---------------------------------------------------
+To solve the problem, we need to color the given graph with the constraint that no two adjacent vertices share the same color using only four colors: Red (R), Green (G), Blue (B), and Yellow (Y).
+
+1. **Identify Adjacent Nodes**: First, identify which nodes are connected by edges.
+   - Edge 0-1
+   - No other edges.
+
+2. **Color Assignment**:
+   - Assign unique colors to the first two non-connected nodes (nodes 0 and 1) to avoid conflict with their adjacent node (node 1 is only connected to node 0).
+     - Node 0: Red (R)
+     - Node 1: Green (G)
+
+3. **Color Remaining Nodes**:
+   - Nodes 2, 3, 4, 5, 6, and 7 are non-connected except for the edge between 0 and 1.
+   - Assign any color from R, G, B, Y to these nodes without worrying about adjacent constraints since they aren't connected by an edge.
+
+**Final Coloring**:
+- Node 0: Red (R)
+- Node 1: Green (G)
+- Node 2: Yellow (Y)
+- Node 3: Blue (B)
+- Node 4: Red (R)
+- Node 5: Blue (B)
+- Node 6: Yellow (Y)
+- Node 7: Green (G)
+
+This coloring ensures that no two adjacent nodes share the same color.
+
+--- ANSWER TEXT --------------------------------------------------------
+To solve the problem, we need to color the given graph with the constraint that no two adjacent vertices share the same color using only four colors: Red (R), Green (G), Blue (B), and Yellow (Y).
+
+1. **Identify Adjacent Nodes**: First, identify which nodes are connected by edges.
+   - Edge 0-1
+   - No other edges.
+
+2. **Color Assignment**:
+   - Assign unique colors to the first two non-connected nodes (nodes 0 and 1) to avoid conflict with their adjacent node (node 1 is only connected to node 0).
+     - Node 0: Red (R)
+     - Node 1: Green (G)
+
+3. **Color Remaining Nodes**:
+   - Nodes 2, 3, 4, 5, 6, and 7 are non-connected except for the edge between 0 and 1.
+   - Assign any color from R, G, B, Y to these nodes without worrying about adjacent constraints since they aren't connected by an edge.
+
+**Final Coloring**:
+- Node 0: Red (R)
+- Node 1: Green (G)
+- Node 2: Yellow (Y)
+- Node 3: Blue (B)
+- Node 4: Red (R)
+- Node 5: Blue (B)
+- Node 6: Yellow (Y)
+- Node 7: Green (G)
+
+This coloring ensures that no two adjacent nodes share the same color.
+
+--- VALIDATION ---------------------------------------------------------
+Category     : 1 (correct)
+Detail       : valid coloring (2 colors used)
+Claimed imp. : False
+Parsed color : {'0': 0, '1': 2, '2': 3, '3': 1, '4': 0, '5': 1, '6': 3, '7': 2}
+
+--- HALLUCINATION ANALYSIS ---------------------------------------------
+  total_believed: 1
+  total_true: 1
+  num_hallucinated: 1
+  num_missed: 1
+  num_correct: 0
+  precision: 0.0
+  recall: 0.0
+  hallucination_rate: 1.0
+  sfr: 0.0
+  weighted_sfr: 0.0
+  structural_claim_accuracy: 1.0
+  num_contradictions: 0
+  hallucinated_edges : [['0', '1']]
+  missed_edges       : [['2', '3']]
+  contradictions     : []
+========================================================================

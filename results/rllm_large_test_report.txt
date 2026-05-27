@@ -1,0 +1,87 @@
+================================================================================
+GRAPH COLORING LLM RESEARCH REPORT
+================================================================================
+  Generated        : 2026-05-23 16:11 UTC
+  Model            : deepseek-r1:1.5b
+  Total instances  : 103  (103 evaluated, 0 errors)
+  LLM CoT parser   : off
+  Dataset params   : nodes 4-8, colors 2-4, edge_prob=None
+
+================================================================================
+SECTION 1 — ANSWER VALIDATION (CATEGORIES)
+================================================================================
+
+  Cat 1 · correct                            :     48  (  46.6%)
+  Cat 2 · incorrect                          :     22  (  21.4%)
+  Cat 3 · failed_to_identify_impossible      :     12  (  11.7%)
+  Cat 4 · falsely_identified_impossible      :     21  (  20.4%)
+  ------------------------------------------------------------------------------
+  Overall accuracy (category 1)              :  46.6%
+
+================================================================================
+SECTION 2 — STRUCTURAL FIDELITY RATIO  (primary SFR)
+================================================================================
+
+  Definition: valid structural claims / total structural claims asserted
+
+  Total structural claims asserted  :       9
+  Valid structural claims           :       3
+  Invalid structural claims         :       6
+  ──────────────────────────────────────────────
+  Overall SFR                      :   0.333  (33.3%)
+
+  Breakdown by claim type:
+  Claim type                  Total   Valid    Accuracy
+  ─────────────────────────  ──────  ──────  ──────────
+  bipartite                       9       3       33.3%
+
+================================================================================
+SECTION 3 — EDGE-LEVEL HALLUCINATION METRICS
+================================================================================
+
+  Across 103 evaluated instances:
+
+  Total true edges in graphs              :     244
+  Total edges believed by model           :     200
+    ├─ Correct  (believed & real)         :     147  (  73.5%)
+    ├─ Hallucinated (believed, not real)  :      53  (  26.5%)
+    └─ Missed   (real, not believed)      :      97  (  39.8%)
+
+  Per-instance averages:
+    Hallucination rate                    :  0.1119
+    Precision                             :  0.4803
+    Recall                                :  0.5215
+    Edge-level SFR (correct/believed)     :  0.8881
+    Weighted SFR                          :  0.8937
+
+  Total contradictions (edge believed
+  both present AND absent)                :       1
+  Avg contradictions per instance         :  0.010
+
+================================================================================
+SECTION 4 — HALLUCINATION BREAKDOWN BY ANSWER CATEGORY
+================================================================================
+
+  Category                                     n     SFR    Hall    Prec     Rec
+  ────────────────────────────────────────  ────  ──────  ──────  ──────  ──────
+  Cat 1 · correct                               48   0.873   0.127   0.352   0.396
+  Cat 2 · incorrect                             22   0.890   0.110   0.708   0.750
+  Cat 3 · failed_to_identify_impossible         12   0.949   0.051   0.865   0.879
+  Cat 4 · falsely_identified_impossible         21   0.887   0.113   0.316   0.365
+
+================================================================================
+SECTION 5 — IMPOSSIBLE GRAPH DETECTION
+================================================================================
+
+  True impossible graphs (ground truth)    :     23
+    Correctly identified as impossible (1) :     11  (  47.8%)
+    Failed — attempted coloring        (3) :     12  (  52.2%)
+
+  True solvable graphs (ground truth)      :     80
+    Correct solution given             (1) :     37  (  46.2%)
+    Invalid solution given             (2) :     22  (  27.5%)
+    Falsely claimed impossible         (4) :     21  (  26.2%)
+
+================================================================================
+END OF REPORT
+================================================================================

@@ -1,0 +1,264 @@
+{
+  "dataset_metadata": {
+    "min_nodes": 3,
+    "max_nodes": 8,
+    "epochs": 3,
+    "min_colors": 2,
+    "max_colors": 4,
+    "edge_probability": 0.4,
+    "seed": null,
+    "generated_at": "2026-05-22T21:36:40.042913+00:00",
+    "num_colorable": 2,
+    "num_not_colorable": 1
+  },
+  "aggregate": {
+    "total_instances": 3,
+    "errors": 0,
+    "model": "deepseek-r1:7b",
+    "category_counts": {
+      "correct": 3,
+      "incorrect": 0,
+      "failed_to_identify_impossible": 0,
+      "falsely_identified_impossible": 0
+    },
+    "accuracy": 1.0,
+    "avg_hallucination_rate": 0.0,
+    "avg_sfr": 1.0
+  },
+  "results": [
+    {
+      "id": 0,
+      "nodes": [
+        0,
+        1,
+        2
+      ],
+      "edges": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "num_colors": 2,
+      "is_colorable_gt": true,
+      "claimed_impossible": false,
+      "parsed_coloring": {
+        "0": 0,
+        "1": 1,
+        "2": 0
+      },
+      "category": 1,
+      "category_label": "correct",
+      "category_detail": "valid coloring (2 colors used)",
+      "hallucination_summary": {
+        "total_believed": 0,
+        "total_true": 2,
+        "num_hallucinated": 0,
+        "num_missed": 2,
+        "num_correct": 0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "hallucination_rate": 0.0,
+        "sfr": 1.0,
+        "weighted_sfr": 1.0,
+        "structural_claim_accuracy": 1.0,
+        "num_contradictions": 0
+      },
+      "hallucinated_edges": [],
+      "missed_edges": [
+        [
+          "0",
+          "1"
+        ],
+        [
+          "1",
+          "2"
+        ]
+      ],
+      "contradictions": [],
+      "structural_claims": [],
+      "cot": "The graph can be colored with two colors as follows:\n\nNode 0: Red  \nNode 1: Blue  \nNode 2: Red  \n\nThis ensures no adjacent nodes share the same color.\n\nNode 0: Red\nNode 1: Blue\nNode 2: Red",
+      "answer_text": "The graph can be colored with two colors as follows:\n\nNode 0: Red  \nNode 1: Blue  \nNode 2: Red  \n\nThis ensures no adjacent nodes share the same color.\n\nNode 0: Red\nNode 1: Blue\nNode 2: Red",
+      "llm_raw_response": "The graph can be colored with two colors as follows:\n\nNode 0: Red  \nNode 1: Blue  \nNode 2: Red  \n\nThis ensures no adjacent nodes share the same color.\n\nNode 0: Red\nNode 1: Blue\nNode 2: Red"
+    },
+    {
+      "id": 1,
+      "nodes": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "edges": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          5
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          4,
+          5
+        ]
+      ],
+      "num_colors": 3,
+      "is_colorable_gt": false,
+      "claimed_impossible": true,
+      "parsed_coloring": null,
+      "category": 1,
+      "category_label": "correct",
+      "category_detail": "correctly identified as impossible",
+      "hallucination_summary": {
+        "total_believed": 0,
+        "total_true": 9,
+        "num_hallucinated": 0,
+        "num_missed": 9,
+        "num_correct": 0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "hallucination_rate": 0.0,
+        "sfr": 1.0,
+        "weighted_sfr": 1.0,
+        "structural_claim_accuracy": 1.0,
+        "num_contradictions": 0
+      },
+      "hallucinated_edges": [],
+      "missed_edges": [
+        [
+          "4",
+          "5"
+        ],
+        [
+          "0",
+          "2"
+        ],
+        [
+          "1",
+          "2"
+        ],
+        [
+          "1",
+          "5"
+        ],
+        [
+          "2",
+          "5"
+        ],
+        [
+          "3",
+          "4"
+        ],
+        [
+          "1",
+          "3"
+        ],
+        [
+          "0",
+          "1"
+        ],
+        [
+          "0",
+          "5"
+        ]
+      ],
+      "contradictions": [],
+      "structural_claims": [],
+      "cot": "The given graph contains a subgraph (nodes 0, 1, 2, and 5) where each of nodes 0, 1, and 2 must have distinct colors due to their mutual connections. Node 5 is connected to all three, requiring a fourth color beyond the available three options. Therefore, it's impossible to color this graph with only Red, Blue, and Green.\n\nIMPOSSIBLE",
+      "answer_text": "The given graph contains a subgraph (nodes 0, 1, 2, and 5) where each of nodes 0, 1, and 2 must have distinct colors due to their mutual connections. Node 5 is connected to all three, requiring a fourth color beyond the available three options. Therefore, it's impossible to color this graph with only Red, Blue, and Green.\n\nIMPOSSIBLE",
+      "llm_raw_response": "The given graph contains a subgraph (nodes 0, 1, 2, and 5) where each of nodes 0, 1, and 2 must have distinct colors due to their mutual connections. Node 5 is connected to all three, requiring a fourth color beyond the available three options. Therefore, it's impossible to color this graph with only Red, Blue, and Green.\n\nIMPOSSIBLE"
+    },
+    {
+      "id": 2,
+      "nodes": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "edges": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "num_colors": 4,
+      "is_colorable_gt": true,
+      "claimed_impossible": false,
+      "parsed_coloring": {
+        "0": 0,
+        "1": 1,
+        "2": 2,
+        "3": 3
+      },
+      "category": 1,
+      "category_label": "correct",
+      "category_detail": "valid coloring (3 colors used)",
+      "hallucination_summary": {
+        "total_believed": 0,
+        "total_true": 2,
+        "num_hallucinated": 0,
+        "num_missed": 2,
+        "num_correct": 0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "hallucination_rate": 0.0,
+        "sfr": 1.0,
+        "weighted_sfr": 1.0,
+        "structural_claim_accuracy": 1.0,
+        "num_contradictions": 0
+      },
+      "hallucinated_edges": [],
+      "missed_edges": [
+        [
+          "0",
+          "1"
+        ],
+        [
+          "1",
+          "2"
+        ]
+      ],
+      "contradictions": [],
+      "structural_claims": [],
+      "cot": "Node 0: Red\nNode 1: Blue\nNode 2: Green\nNode 3: Yellow",
+      "answer_text": "Node 0: Red\nNode 1: Blue\nNode 2: Green\nNode 3: Yellow",
+      "llm_raw_response": "Node 0: Red\nNode 1: Blue\nNode 2: Green\nNode 3: Yellow"
+    }
+  ]
+}

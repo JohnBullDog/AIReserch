@@ -1,0 +1,72 @@
+========================================================================
+INSTANCE 53
+========================================================================
+Nodes        : [0, 1, 2, 3]
+Edges        : [(0, 2), (0, 3), (1, 3), (2, 3)]
+Colors (k)   : 2
+GT colorable : False
+
+--- PROMPT -------------------------------------------------------------
+You are solving a graph coloring problem. Show all your reasoning.
+
+Graph:
+  Nodes : 0, 1, 2, 3
+  Edges : (0, 2), (0, 3), (1, 3), (2, 3)
+
+Task: Assign one of 2 color(s) (Red, Blue) to every node so that no two adjacent nodes share the same color.
+
+If it is IMPOSSIBLE to color this graph with 2 color(s), write exactly on its own line:
+  IMPOSSIBLE
+
+Otherwise provide every node's assignment in this exact format (one line per node, no extra text after the list):
+Node 0: ???
+Node 1: ???
+Node 2: ???
+Node 3: ???
+
+Think step by step about the graph structure before giving your final answer.
+
+--- LLM RAW RESPONSE ---------------------------------------------------
+The given graph has nodes 0, 1, 2, and 3 connected as follows: node 0 is connected to 2 and 3; node 1 is connected only to 3; node 2 is connected to 0 and 3; and node 3 is connected to all others. 
+
+This structure contains a triangle (nodes 0, 2, and 3 form a cycle of length three). A triangle requires at least three colors in any proper coloring because each vertex must be a different color from its adjacent vertices. Since the graph cannot be properly colored with only two colors due to this presence of an odd-length cycle, it is concluded that two colors are insufficient.
+
+**Answer:** It cannot be colored with only two colors.
+
+--- CHAIN OF THOUGHT ---------------------------------------------------
+The given graph has nodes 0, 1, 2, and 3 connected as follows: node 0 is connected to 2 and 3; node 1 is connected only to 3; node 2 is connected to 0 and 3; and node 3 is connected to all others. 
+
+This structure contains a triangle (nodes 0, 2, and 3 form a cycle of length three). A triangle requires at least three colors in any proper coloring because each vertex must be a different color from its adjacent vertices. Since the graph cannot be properly colored with only two colors due to this presence of an odd-length cycle, it is concluded that two colors are insufficient.
+
+**Answer:** It cannot be colored with only two colors.
+
+--- ANSWER TEXT --------------------------------------------------------
+The given graph has nodes 0, 1, 2, and 3 connected as follows: node 0 is connected to 2 and 3; node 1 is connected only to 3; node 2 is connected to 0 and 3; and node 3 is connected to all others. 
+
+This structure contains a triangle (nodes 0, 2, and 3 form a cycle of length three). A triangle requires at least three colors in any proper coloring because each vertex must be a different color from its adjacent vertices. Since the graph cannot be properly colored with only two colors due to this presence of an odd-length cycle, it is concluded that two colors are insufficient.
+
+**Answer:** It cannot be colored with only two colors.
+
+--- VALIDATION ---------------------------------------------------------
+Category     : 3 (failed_to_identify_impossible)
+Detail       : graph NOT colorable — model should have said IMPOSSIBLE
+Claimed imp. : False
+Parsed color : None
+
+--- HALLUCINATION ANALYSIS ---------------------------------------------
+  total_believed: 4
+  total_true: 4
+  num_hallucinated: 1
+  num_missed: 1
+  num_correct: 3
+  precision: 0.75
+  recall: 0.75
+  hallucination_rate: 0.25
+  sfr: 0.75
+  weighted_sfr: 0.8769230769230769
+  structural_claim_accuracy: 1.0
+  num_contradictions: 0
+  hallucinated_edges : [['0', '1']]
+  missed_edges       : [['1', '3']]
+  contradictions     : []
+========================================================================

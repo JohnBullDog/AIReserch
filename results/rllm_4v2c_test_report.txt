@@ -1,0 +1,87 @@
+================================================================================
+GRAPH COLORING LLM RESEARCH REPORT
+================================================================================
+  Generated        : 2026-05-23 15:35 UTC
+  Model            : deepseek-r1:1.5b
+  Total instances  : 5  (5 evaluated, 0 errors)
+  LLM CoT parser   : off
+  Dataset params   : nodes 4-4, colors 2-2, edge_prob=None
+
+================================================================================
+SECTION 1 — ANSWER VALIDATION (CATEGORIES)
+================================================================================
+
+  Cat 1 · correct                            :      2  (  40.0%)
+  Cat 2 · incorrect                          :      1  (  20.0%)
+  Cat 3 · failed_to_identify_impossible      :      0  (   0.0%)
+  Cat 4 · falsely_identified_impossible      :      2  (  40.0%)
+  ------------------------------------------------------------------------------
+  Overall accuracy (category 1)              :  40.0%
+
+================================================================================
+SECTION 2 — STRUCTURAL FIDELITY RATIO  (primary SFR)
+================================================================================
+
+  Definition: valid structural claims / total structural claims asserted
+
+  Total structural claims asserted  :       1
+  Valid structural claims           :       1
+  Invalid structural claims         :       0
+  ──────────────────────────────────────────────
+  Overall SFR                      :   1.000  (100.0%)
+
+  Breakdown by claim type:
+  Claim type                  Total   Valid    Accuracy
+  ─────────────────────────  ──────  ──────  ──────────
+  bipartite                       1       1      100.0%
+
+================================================================================
+SECTION 3 — EDGE-LEVEL HALLUCINATION METRICS
+================================================================================
+
+  Across 5 evaluated instances:
+
+  Total true edges in graphs              :       9
+  Total edges believed by model           :       7
+    ├─ Correct  (believed & real)         :       6  (  85.7%)
+    ├─ Hallucinated (believed, not real)  :       1  (  14.3%)
+    └─ Missed   (real, not believed)      :       3  (  33.3%)
+
+  Per-instance averages:
+    Hallucination rate                    :  0.0667
+    Precision                             :  0.5333
+    Recall                                :  0.6000
+    Edge-level SFR (correct/believed)     :  0.9333
+    Weighted SFR                          :  0.9385
+
+  Total contradictions (edge believed
+  both present AND absent)                :       0
+  Avg contradictions per instance         :  0.000
+
+================================================================================
+SECTION 4 — HALLUCINATION BREAKDOWN BY ANSWER CATEGORY
+================================================================================
+
+  Category                                     n     SFR    Hall    Prec     Rec
+  ────────────────────────────────────────  ────  ──────  ──────  ──────  ──────
+  Cat 1 · correct                                2   1.000   0.000   0.000   0.000
+  Cat 2 · incorrect                              1   0.667   0.333   0.667   1.000
+  Cat 3 · failed_to_identify_impossible          0       —       —       —       —
+  Cat 4 · falsely_identified_impossible          2   1.000   0.000   1.000   1.000
+
+================================================================================
+SECTION 5 — IMPOSSIBLE GRAPH DETECTION
+================================================================================
+
+  True impossible graphs (ground truth)    :      0
+    Correctly identified as impossible (1) :      0  (   N/A)
+    Failed — attempted coloring        (3) :      0  (   N/A)
+
+  True solvable graphs (ground truth)      :      5
+    Correct solution given             (1) :      2  (  40.0%)
+    Invalid solution given             (2) :      1  (  20.0%)
+    Falsely claimed impossible         (4) :      2  (  40.0%)
+
+================================================================================
+END OF REPORT
+================================================================================

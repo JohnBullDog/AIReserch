@@ -1,0 +1,315 @@
+{
+  "dataset_metadata": {
+    "min_nodes": 4,
+    "max_nodes": 7,
+    "epochs": 3,
+    "min_colors": 2,
+    "max_colors": 3,
+    "edge_probability": 0.4,
+    "seed": 30,
+    "generated_at": "2026-05-22T22:07:54.728448+00:00",
+    "num_colorable": 2,
+    "num_not_colorable": 1
+  },
+  "aggregate": {
+    "total_instances": 3,
+    "errors": 0,
+    "model": "deepseek-r1:7b",
+    "llm_cot_parser_used": true,
+    "category_counts": {
+      "correct": 2,
+      "incorrect": 1,
+      "failed_to_identify_impossible": 0,
+      "falsely_identified_impossible": 0
+    },
+    "accuracy": 0.6666666666666666,
+    "avg_hallucination_rate": 0.0,
+    "avg_sfr": 1.0
+  },
+  "results": [
+    {
+      "id": 0,
+      "nodes": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "edges": [
+        [
+          0,
+          4
+        ],
+        [
+          0,
+          5
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          2,
+          4
+        ]
+      ],
+      "num_colors": 2,
+      "is_colorable_gt": false,
+      "claimed_impossible": true,
+      "parsed_coloring": null,
+      "category": 1,
+      "category_label": "correct",
+      "category_detail": "correctly identified as impossible",
+      "hallucination_summary": {
+        "total_believed": 3,
+        "total_true": 6,
+        "num_hallucinated": 0,
+        "num_missed": 3,
+        "num_correct": 3,
+        "precision": 1.0,
+        "recall": 0.5,
+        "hallucination_rate": 0.0,
+        "sfr": 1.0,
+        "weighted_sfr": 1.0,
+        "structural_claim_accuracy": 0.0,
+        "num_contradictions": 0
+      },
+      "hallucinated_edges": [],
+      "missed_edges": [
+        [
+          "1",
+          "3"
+        ],
+        [
+          "0",
+          "5"
+        ],
+        [
+          "0",
+          "4"
+        ]
+      ],
+      "contradictions": [],
+      "structural_claims": [
+        {
+          "type": "graph_class",
+          "class": "bipartite",
+          "valid": false
+        }
+      ],
+      "prompt": "You are solving a graph coloring problem. Show all your reasoning.\n\nGraph:\n  Nodes : 0, 1, 2, 3, 4, 5\n  Edges : (0, 4), (0, 5), (1, 2), (1, 3), (1, 4), (2, 4)\n\nTask: Assign one of 2 color(s) (Red, Blue) to every node so that no two adjacent nodes share the same color.\n\nIf it is IMPOSSIBLE to color this graph with 2 color(s), write exactly on its own line:\n  IMPOSSIBLE\n\nOtherwise provide every node's assignment in this exact format (one line per node, no extra text after the list):\nNode 0: ???\nNode 1: ???\nNode 2: ???\nNode 3: ???\nNode 4: ???\nNode 5: ???\n\nThink step by step about the graph structure before giving your final answer.",
+      "cot": "The task requires determining if the given graph can be colored using two colors (Red and Blue) such that no two adjacent nodes share the same color. \n\nUpon analyzing the graph structure, it was found that the graph contains an odd-length cycle (specifically a triangle involving nodes 1, 2, and 4). Since bipartite graphs (which can be colored with two colors without conflicts) cannot have any odd-length cycles, this graph is not bipartite. Therefore, it's impossible to color the graph using only two colors without adjacent nodes sharing the same color.\n\n**IMPOSSIBLE**",
+      "answer_text": "The task requires determining if the given graph can be colored using two colors (Red and Blue) such that no two adjacent nodes share the same color. \n\nUpon analyzing the graph structure, it was found that the graph contains an odd-length cycle (specifically a triangle involving nodes 1, 2, and 4). Since bipartite graphs (which can be colored with two colors without conflicts) cannot have any odd-length cycles, this graph is not bipartite. Therefore, it's impossible to color the graph using only two colors without adjacent nodes sharing the same color.\n\n**IMPOSSIBLE**",
+      "llm_raw_response": "The task requires determining if the given graph can be colored using two colors (Red and Blue) such that no two adjacent nodes share the same color. \n\nUpon analyzing the graph structure, it was found that the graph contains an odd-length cycle (specifically a triangle involving nodes 1, 2, and 4). Since bipartite graphs (which can be colored with two colors without conflicts) cannot have any odd-length cycles, this graph is not bipartite. Therefore, it's impossible to color the graph using only two colors without adjacent nodes sharing the same color.\n\n**IMPOSSIBLE**"
+    },
+    {
+      "id": 1,
+      "nodes": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "edges": [
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          1,
+          6
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          3,
+          6
+        ],
+        [
+          4,
+          5
+        ]
+      ],
+      "num_colors": 3,
+      "is_colorable_gt": true,
+      "claimed_impossible": false,
+      "parsed_coloring": {
+        "1": 2,
+        "2": 1,
+        "3": 2,
+        "4": 0,
+        "5": 1,
+        "6": 0
+      },
+      "category": 2,
+      "category_label": "incorrect",
+      "category_detail": "0 adjacent pair(s) share a color",
+      "hallucination_summary": {
+        "total_believed": 0,
+        "total_true": 8,
+        "num_hallucinated": 0,
+        "num_missed": 8,
+        "num_correct": 0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "hallucination_rate": 0.0,
+        "sfr": 1.0,
+        "weighted_sfr": 1.0,
+        "structural_claim_accuracy": 1.0,
+        "num_contradictions": 0
+      },
+      "hallucinated_edges": [],
+      "missed_edges": [
+        [
+          "2",
+          "4"
+        ],
+        [
+          "0",
+          "3"
+        ],
+        [
+          "3",
+          "4"
+        ],
+        [
+          "4",
+          "5"
+        ],
+        [
+          "1",
+          "6"
+        ],
+        [
+          "3",
+          "6"
+        ],
+        [
+          "0",
+          "2"
+        ],
+        [
+          "3",
+          "5"
+        ]
+      ],
+      "contradictions": [],
+      "structural_claims": [],
+      "prompt": "You are solving a graph coloring problem. Show all your reasoning.\n\nGraph:\n  Nodes : 0, 1, 2, 3, 4, 5, 6\n  Edges : (0, 2), (0, 3), (1, 6), (2, 4), (3, 4), (3, 5), (3, 6), (4, 5)\n\nTask: Assign one of 3 color(s) (Red, Blue, Green) to every node so that no two adjacent nodes share the same color.\n\nIf it is IMPOSSIBLE to color this graph with 3 color(s), write exactly on its own line:\n  IMPOSSIBLE\n\nOtherwise provide every node's assignment in this exact format (one line per node, no extra text after the list):\nNode 0: ???\nNode 1: ???\nNode 2: ???\nNode 3: ???\nNode 4: ???\nNode 5: ???\nNode 6: ???\n\nThink step by step about the graph structure before giving your final answer.",
+      "cot": "The given graph can indeed be colored using three colors\u2014Red, Green, and Blue\u2014without any adjacent nodes sharing the same color.\n\nHere's the step-by-step coloring:\n\n1. Assign Red to Node 0.\n2. Assign Blue to Node 2 (since it is connected to Node 0).\n3. Assign Green to Node 3 (as it is not directly connected to Node 0 and needs a different color than its other neighbor, Node 2 will get assigned later).\n4. Assign Red to Node 4 (it cannot be Blue due to Node 2 or Green due to Node 3; hence Red is chosen).\n5. Assign Blue to Node 5 (only connected to Node 3 which is Green).\n6. Assign Red to Node 6, but ensuring it's different from its neighbor Node 3 (Green) and not conflicting with other assignments.\n7. Finally, assign Green to Node 1 as it only needs a color different from Node 6.\n\nThe final coloring is:\n\n- **Node 0**: Red\n- **Node 2**: Blue\n- **Node 3**: Green\n- **Node 4**: Red\n- **Node 5**: Blue\n- **Node 6**: Red\n- **Node 1**: Green\n\nThis assignment ensures that no two adjacent nodes have the same color, thus satisfying the problem's constraints.\n\n**Answer**\nThe graph can be colored with three colors as follows:\n\n0: Red  \n1: Green  \n2: Blue  \n3: Green  \n4: Red  \n5: Blue  \n6: Red  \n\nSo, there is a valid coloring. The final answer is that it is possible and one such coloring exists.\n\n$\\boxed{\\text{Possible}}$",
+      "answer_text": "The given graph can indeed be colored using three colors\u2014Red, Green, and Blue\u2014without any adjacent nodes sharing the same color.\n\nHere's the step-by-step coloring:\n\n1. Assign Red to Node 0.\n2. Assign Blue to Node 2 (since it is connected to Node 0).\n3. Assign Green to Node 3 (as it is not directly connected to Node 0 and needs a different color than its other neighbor, Node 2 will get assigned later).\n4. Assign Red to Node 4 (it cannot be Blue due to Node 2 or Green due to Node 3; hence Red is chosen).\n5. Assign Blue to Node 5 (only connected to Node 3 which is Green).\n6. Assign Red to Node 6, but ensuring it's different from its neighbor Node 3 (Green) and not conflicting with other assignments.\n7. Finally, assign Green to Node 1 as it only needs a color different from Node 6.\n\nThe final coloring is:\n\n- **Node 0**: Red\n- **Node 2**: Blue\n- **Node 3**: Green\n- **Node 4**: Red\n- **Node 5**: Blue\n- **Node 6**: Red\n- **Node 1**: Green\n\nThis assignment ensures that no two adjacent nodes have the same color, thus satisfying the problem's constraints.\n\n**Answer**\nThe graph can be colored with three colors as follows:\n\n0: Red  \n1: Green  \n2: Blue  \n3: Green  \n4: Red  \n5: Blue  \n6: Red  \n\nSo, there is a valid coloring. The final answer is that it is possible and one such coloring exists.\n\n$\\boxed{\\text{Possible}}$",
+      "llm_raw_response": "The given graph can indeed be colored using three colors\u2014Red, Green, and Blue\u2014without any adjacent nodes sharing the same color.\n\nHere's the step-by-step coloring:\n\n1. Assign Red to Node 0.\n2. Assign Blue to Node 2 (since it is connected to Node 0).\n3. Assign Green to Node 3 (as it is not directly connected to Node 0 and needs a different color than its other neighbor, Node 2 will get assigned later).\n4. Assign Red to Node 4 (it cannot be Blue due to Node 2 or Green due to Node 3; hence Red is chosen).\n5. Assign Blue to Node 5 (only connected to Node 3 which is Green).\n6. Assign Red to Node 6, but ensuring it's different from its neighbor Node 3 (Green) and not conflicting with other assignments.\n7. Finally, assign Green to Node 1 as it only needs a color different from Node 6.\n\nThe final coloring is:\n\n- **Node 0**: Red\n- **Node 2**: Blue\n- **Node 3**: Green\n- **Node 4**: Red\n- **Node 5**: Blue\n- **Node 6**: Red\n- **Node 1**: Green\n\nThis assignment ensures that no two adjacent nodes have the same color, thus satisfying the problem's constraints.\n\n**Answer**\nThe graph can be colored with three colors as follows:\n\n0: Red  \n1: Green  \n2: Blue  \n3: Green  \n4: Red  \n5: Blue  \n6: Red  \n\nSo, there is a valid coloring. The final answer is that it is possible and one such coloring exists.\n\n$\\boxed{\\text{Possible}}$"
+    },
+    {
+      "id": 2,
+      "nodes": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "edges": [
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          4,
+          5
+        ]
+      ],
+      "num_colors": 2,
+      "is_colorable_gt": true,
+      "claimed_impossible": false,
+      "parsed_coloring": {
+        "0": 0,
+        "1": 0,
+        "2": 1,
+        "3": 1,
+        "4": 1,
+        "5": 0
+      },
+      "category": 1,
+      "category_label": "correct",
+      "category_detail": "valid coloring (2 colors used)",
+      "hallucination_summary": {
+        "total_believed": 1,
+        "total_true": 4,
+        "num_hallucinated": 0,
+        "num_missed": 3,
+        "num_correct": 1,
+        "precision": 1.0,
+        "recall": 0.25,
+        "hallucination_rate": 0.0,
+        "sfr": 1.0,
+        "weighted_sfr": 1.0,
+        "structural_claim_accuracy": 1.0,
+        "num_contradictions": 0
+      },
+      "hallucinated_edges": [],
+      "missed_edges": [
+        [
+          "3",
+          "5"
+        ],
+        [
+          "4",
+          "5"
+        ],
+        [
+          "1",
+          "4"
+        ]
+      ],
+      "contradictions": [],
+      "structural_claims": [
+        {
+          "type": "graph_class",
+          "class": "bipartite",
+          "valid": true
+        }
+      ],
+      "prompt": "You are solving a graph coloring problem. Show all your reasoning.\n\nGraph:\n  Nodes : 0, 1, 2, 3, 4, 5\n  Edges : (0, 2), (1, 4), (3, 5), (4, 5)\n\nTask: Assign one of 2 color(s) (Red, Blue) to every node so that no two adjacent nodes share the same color.\n\nIf it is IMPOSSIBLE to color this graph with 2 color(s), write exactly on its own line:\n  IMPOSSIBLE\n\nOtherwise provide every node's assignment in this exact format (one line per node, no extra text after the list):\nNode 0: ???\nNode 1: ???\nNode 2: ???\nNode 3: ???\nNode 4: ???\nNode 5: ???\n\nThink step by step about the graph structure before giving your final answer.",
+      "cot": "To determine if the graph is bipartite (can be colored with two colors), we examine each connected component:\n\n1. **Component A (Nodes 0 and 2):**\n   - Node 0 connected to Node 2.\n   - Color: Node 0 Red, Node 2 Blue.\n\n2. **Component B (Nodes 1, 3, 4, 5):**\n   - Start with Node 1 as Red.\n   - Node 4 (connected to Node 1) is Blue.\n   - Node 5 (connected to Node 4) is Red.\n   - Node 3 (connected to Node 5) is Blue.\n\nThus, both components are bipartitioned without conflicts. \n\n**Final Answer:**\n\nYes, the graph can be colored with two colors as follows:\n- Node 0: Red\n- Node 1: Red\n- Node 2: Blue\n- Node 3: Blue\n- Node 4: Blue\n- Node 5: Red",
+      "answer_text": "To determine if the graph is bipartite (can be colored with two colors), we examine each connected component:\n\n1. **Component A (Nodes 0 and 2):**\n   - Node 0 connected to Node 2.\n   - Color: Node 0 Red, Node 2 Blue.\n\n2. **Component B (Nodes 1, 3, 4, 5):**\n   - Start with Node 1 as Red.\n   - Node 4 (connected to Node 1) is Blue.\n   - Node 5 (connected to Node 4) is Red.\n   - Node 3 (connected to Node 5) is Blue.\n\nThus, both components are bipartitioned without conflicts. \n\n**Final Answer:**\n\nYes, the graph can be colored with two colors as follows:\n- Node 0: Red\n- Node 1: Red\n- Node 2: Blue\n- Node 3: Blue\n- Node 4: Blue\n- Node 5: Red",
+      "llm_raw_response": "To determine if the graph is bipartite (can be colored with two colors), we examine each connected component:\n\n1. **Component A (Nodes 0 and 2):**\n   - Node 0 connected to Node 2.\n   - Color: Node 0 Red, Node 2 Blue.\n\n2. **Component B (Nodes 1, 3, 4, 5):**\n   - Start with Node 1 as Red.\n   - Node 4 (connected to Node 1) is Blue.\n   - Node 5 (connected to Node 4) is Red.\n   - Node 3 (connected to Node 5) is Blue.\n\nThus, both components are bipartitioned without conflicts. \n\n**Final Answer:**\n\nYes, the graph can be colored with two colors as follows:\n- Node 0: Red\n- Node 1: Red\n- Node 2: Blue\n- Node 3: Blue\n- Node 4: Blue\n- Node 5: Red"
+    }
+  ]
+}

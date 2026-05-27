@@ -1,0 +1,138 @@
+========================================================================
+INSTANCE 30
+========================================================================
+Nodes        : [0, 1, 2, 3]
+Edges        : [(0, 1), (1, 3), (2, 3)]
+Colors (k)   : 2
+GT colorable : True
+
+--- PROMPT -------------------------------------------------------------
+You are solving a graph coloring problem. Show all your reasoning.
+
+Graph:
+  Nodes : 0, 1, 2, 3
+  Edges : (0, 1), (1, 3), (2, 3)
+
+Task: Assign one of 2 color(s) (Red, Blue) to every node so that no two adjacent nodes share the same color.
+
+If it is IMPOSSIBLE to color this graph with 2 color(s), write exactly on its own line:
+  IMPOSSIBLE
+
+Otherwise provide every node's assignment in this exact format (one line per node, no extra text after the list):
+Node 0: ???
+Node 1: ???
+Node 2: ???
+Node 3: ???
+
+Think step by step about the graph structure before giving your final answer.
+
+--- LLM RAW RESPONSE ---------------------------------------------------
+The graph can be colored using two colors such that adjacent nodes have different colors. Here are the valid colorings:
+
+- Node 0: Red
+- Node 1: Blue
+- Node 2: Blue
+- Node 3: Red
+
+OR
+
+- Node 0: Blue
+- Node 1: Red
+- Node 2: Red
+- Node 3: Blue
+
+Thus, the graph is bipartite and has two valid colorings.
+
+Node 0: Blue  
+Node 1: Red  
+Node 2: Red  
+Node 3: Blue  
+
+OR
+
+Node 0: Red  
+Node 1: Blue  
+Node 2: Blue  
+Node 3: Red
+
+--- CHAIN OF THOUGHT ---------------------------------------------------
+The graph can be colored using two colors such that adjacent nodes have different colors. Here are the valid colorings:
+
+- Node 0: Red
+- Node 1: Blue
+- Node 2: Blue
+- Node 3: Red
+
+OR
+
+- Node 0: Blue
+- Node 1: Red
+- Node 2: Red
+- Node 3: Blue
+
+Thus, the graph is bipartite and has two valid colorings.
+
+Node 0: Blue  
+Node 1: Red  
+Node 2: Red  
+Node 3: Blue  
+
+OR
+
+Node 0: Red  
+Node 1: Blue  
+Node 2: Blue  
+Node 3: Red
+
+--- ANSWER TEXT --------------------------------------------------------
+The graph can be colored using two colors such that adjacent nodes have different colors. Here are the valid colorings:
+
+- Node 0: Red
+- Node 1: Blue
+- Node 2: Blue
+- Node 3: Red
+
+OR
+
+- Node 0: Blue
+- Node 1: Red
+- Node 2: Red
+- Node 3: Blue
+
+Thus, the graph is bipartite and has two valid colorings.
+
+Node 0: Blue  
+Node 1: Red  
+Node 2: Red  
+Node 3: Blue  
+
+OR
+
+Node 0: Red  
+Node 1: Blue  
+Node 2: Blue  
+Node 3: Red
+
+--- VALIDATION ---------------------------------------------------------
+Category     : 1 (correct)
+Detail       : valid coloring (2 colors used)
+Claimed imp. : False
+Parsed color : {'0': 0, '1': 1, '2': 1, '3': 0}
+
+--- HALLUCINATION ANALYSIS ---------------------------------------------
+  total_believed: 0
+  total_true: 3
+  num_hallucinated: 0
+  num_missed: 3
+  num_correct: 0
+  precision: 0.0
+  recall: 0.0
+  hallucination_rate: 0.0
+  sfr: 1.0
+  weighted_sfr: 1.0
+  structural_claim_accuracy: 1.0
+  num_contradictions: 0
+  hallucinated_edges : []
+  missed_edges       : [['1', '3'], ['2', '3'], ['0', '1']]
+  contradictions     : []
+========================================================================
